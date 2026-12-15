@@ -1,0 +1,6 @@
+{
+  "name": "Daniel Clothings",
+  "description": "A premium cultural clothing store featuring exquisite Nigerian fashion, corporate wear, and luxury attire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
